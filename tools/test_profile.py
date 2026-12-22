@@ -23,7 +23,7 @@ def test_readme_shows_every_image_once() -> None:
 
 def test_link_row_fits_on_one_line() -> None:
     _, readme = build_all(STATS)
-    row = next(line for line in readme.splitlines() if "link-x.svg" in line)
+    row = next(line for line in readme.splitlines() if "link-linkedin.svg" in line)
     widths = [float(w) for w in re.findall(r'width="([\d.]+)%"', row)]
     assert len(widths) == len(LINKS)
     assert 99.9 < sum(widths) <= 100

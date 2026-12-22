@@ -20,11 +20,9 @@ MARGIN = 24
 PHRASE = ["founding engineer at a startup.", "on the side, i build tools."]
 TAGS = "19 · paris · station f · 42"
 LINKS = [
-    ("x", "https://x.com/lystriq"),
-    ("threads", "https://www.threads.com/@lystriq"),
     ("linkedin", "https://www.linkedin.com/in/louis-stanislawek/"),
-    ("kindric", "https://github.com/LouisStani/kindric"),
-    ("hove", "https://github.com/LouisStani/hove"),
+    ("kindric", "https://github.com/lystriq/kindric"),
+    ("hove", "https://github.com/lystriq/hove"),
 ]
 LINK_ROW_HEIGHT = 56
 CHIP_HEIGHT = 26
@@ -188,7 +186,7 @@ def build_all(stats: dict) -> tuple[dict[str, str], str]:
     for i, item in enumerate(projects):
         name = f"project-{item['repo']}.svg"
         images[name] = project(fonts, item, i == 0)
-        lines.append(f'<a href="https://github.com/LouisStani/{item["repo"]}"><img src="assets/{name}" alt="{alt(images[name])}" width="100%"></a>')
+        lines.append(f'<a href="https://github.com/lystriq/{item["repo"]}"><img src="assets/{name}" alt="{alt(images[name])}" width="100%"></a>')
     images["trophies.svg"] = trophies(fonts, stats["trophies"])
     lines.append(f'<a href="{TROPHY_LINK}"><img src="assets/trophies.svg" alt="{alt(images["trophies.svg"])}" width="100%"></a>')
     # One HTML block: GitHub would wrap a line that starts with <img> in a <p> and its margin.

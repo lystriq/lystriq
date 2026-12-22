@@ -16,7 +16,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-LOGIN = "LouisStani"
+LOGIN = "lystriq"
 RELEASE_REPOS = ["kindric"]
 STATS = Path(__file__).parent / "stats.json"
 API = "https://api.github.com/graphql"
