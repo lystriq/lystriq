@@ -7,14 +7,14 @@
       "rank": "SS",
       "name": "commits",
       "title": "deep committer",
-      "number": "2,700+",
+      "number": "2,900+",
       "detail": "commits in 12 months"
     },
     {
-      "rank": "S",
+      "rank": "SS",
       "name": "pull requests",
-      "title": "super puller",
-      "number": "470+",
+      "title": "deep puller",
+      "number": "500+",
       "detail": "pull requests opened"
     },
     {
@@ -32,9 +32,9 @@
       "detail": "repositories owned"
     },
     {
-      "rank": "A",
+      "rank": "AA",
       "name": "experience",
-      "title": "intermediate dev",
+      "title": "experienced dev",
       "number": "2022",
       "detail": "on github since then"
     }
