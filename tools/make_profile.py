@@ -22,7 +22,6 @@ TAGS = "19 · paris · station f · 42"
 LINKS = [
     ("linkedin", "https://www.linkedin.com/in/louis-stanislawek/"),
     ("kindric", "https://github.com/lystriq/kindric"),
-    ("hove", "https://github.com/lystriq/hove"),
 ]
 LINK_ROW_HEIGHT = 56
 CHIP_HEIGHT = 26
@@ -39,18 +38,6 @@ PROJECTS = [
             "split panes, tabs, and sessions that talk to each other.",
         ],
         "footer": "rust · linux, macos, windows · gpl-3.0 · built with claude code",
-    },
-    {
-        "name": "hove",
-        "repo": "hove",
-        "logo": HERE / "assets/hove.svg",
-        # No release yet: the pill says so instead of "live".
-        "state": "in progress",
-        "lines": [
-            "one place to keep an eye on your whole homelab.",
-            "see what runs, catch what breaks, fix it from your terminal.",
-        ],
-        "footer": "python · fastapi · mariadb · docker",
     },
 ]
 PROJECT_HEIGHT = 150

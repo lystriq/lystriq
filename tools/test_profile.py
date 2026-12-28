@@ -3,7 +3,7 @@
 import re
 
 from make_banner import WIDTH
-from make_profile import LINKS, PROJECTS, build_all
+from make_profile import LINKS, build_all
 
 STATS = {
     "releases": {"kindric": "v1.0.0"},
@@ -39,6 +39,5 @@ def test_link_cells_cover_the_width() -> None:
 def test_release_replaces_the_state_and_alt_text_matches() -> None:
     images, readme = build_all(STATS)
     assert 'aria-label="kindric (v1.0.0): ' in images["project-kindric.svg"]
-    assert 'aria-label="hove (in progress): ' in images[f"project-{PROJECTS[1]['repo']}.svg"]
     assert 'alt="kindric (v1.0.0): ' in readme
     assert "first star (C): 3 stars on my projects" in images["trophies.svg"]
